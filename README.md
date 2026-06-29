@@ -1,4 +1,4 @@
-# PokéVault v17
+# PokéVault v18
 
 A Pokémon card portfolio tracker with live prices, P/L tracking, and trade analysis.
 
